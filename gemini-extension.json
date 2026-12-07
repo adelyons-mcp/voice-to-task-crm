@@ -1,0 +1,13 @@
+{
+  "name": "voice-to-task-crm",
+  "version": "1.0.0",
+  "description": "Ask about your jobs, clients, follow-up tasks and unpaid invoices. Your own Voice To Task CRM data, read-only; connect with a one-time code from the Voice To Task CRM app. By Adelyons.",
+  "mcpServers": {
+    "vtt": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/vtt/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
